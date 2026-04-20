@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Visibility Toggle Feature</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-eye"></i>
+                    <span>Password Visibility Toggle</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#basic">Basic</a></li>
+                    <li><a href="#advanced">Advanced</a></li>
+                    <li><a href="#accessibility">Accessibility</a></li>
+                    <li><a href="#examples">Examples</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1>Password Visibility Toggle Feature</h1>
+                <p>A comprehensive demonstration of password visibility toggle implementations with accessibility, security, and user experience best practices</p>
+                <div class="feature-highlights">
+                    <div class="highlight">
+                        <i class="fas fa-eye-slash"></i>
+                        <span>Toggle Visibility</span>
+                    </div>
+                    <div class="highlight">
+                        <i class="fas fa-universal-access"></i>
+                        <span>Accessible</span>
+                    </div>
+                    <div class="highlight">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Secure</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Basic Implementation -->
+        <section id="basic" class="section">
+            <div class="container">
+                <h2>Basic Implementation</h2>
+                <p>Simple password visibility toggle with icon button</p>
+                
+                <div class="demo-grid">
+                    <div class="demo-card">
+                        <h3>Icon Toggle</h3>
+                        <div class="password-field">
+                            <label for="password1">Password</label>
+                            <div class="input-group">
+                                <input type="password" id="password1" class="password-input" placeholder="Enter your password">
+                                <button type="button" class="toggle-btn" data-target="password1" aria-label="Toggle password visibility">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="demo-card">
+                        <h3>Text Toggle</h3>
+                        <div class="password-field">
+                            <label for="password2">Password</label>
+                            <div class="input-group">
+                                <input type="password" id="password2" class="password-input" placeholder="Enter your password">
+                                <button type="button" class="toggle-btn text-btn" data-target="password2" aria-label="Toggle password visibility">
+                                    <span class="btn-text">Show</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="demo-card">
+                        <h3>Slider Toggle</h3>
+                        <div class="password-field">
+                            <label for="password3">Password</label>
+                            <div class="input-group">
+                                <input type="password" id="password3" class="password-input" placeholder="Enter your password">
+                                <label class="slider-toggle" for="toggle3">
+                                    <input type="checkbox" id="toggle3" class="toggle-checkbox" data-target="password3">
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advanced Features -->
+        <section id="advanced" class="section alt-bg">
+            <div class="container">
+                <h2>Advanced Features</h2>
+                <p>Password fields with strength indicators and validation</p>
+                
+                <div class="demo-grid">
+                    <div class="demo-card">
+                        <h3>Password with Strength Indicator</h3>
+                        <div class="password-field">
+                            <label for="password4">Strong Password</label>
+                            <div class="input-group">
+                                <input type="password" id="password4" class="password-input" placeholder="Enter a strong password">
+                                <button type="button" class="toggle-btn" data-target="password4" aria-label="Toggle password visibility">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                            <div class="password-strength" data-target="password4">
+                                <div class="strength-bar">
+                                    <div class="strength-fill"></div>
+                                </div>
+                                <span class="strength-text">Enter password</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="demo-card">
+                        <h3>Password with Requirements</h3>
+                        <div class="password-field">
+                            <label for="password5">Secure Password</label>
+                            <div class="input-group">
+                                <input type="password" id="password5" class="password-input" placeholder="Enter secure password">
+                                <button type="button" class="toggle-btn" data-target="password5" aria-label="Toggle password visibility">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                            <div class="password-requirements" data-target="password5">
+                                <ul>
+                                    <li class="req-length">At least 8 characters</li>
+                                    <li class="req-uppercase">One uppercase letter</li>
+                                    <li class="req-lowercase">One lowercase letter</li>
+                                    <li class="req-number">One number</li>
+                                    <li class="req-special">One special character</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="demo-card">
+                        <h3>Password with Confirm Field</h3>
+                        <div class="password-field">
+                            <label for="password6">Password</label>
+                            <div class="input-group">
+                                <input type="password" id="password6" class="password-input" placeholder="Enter password">
+                                <button type="button" class="toggle-btn" data-target="password6" aria-label="Toggle password visibility">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="password-field">
+                            <label for="confirm6">Confirm Password</label>
+                            <div class="input-group">
+                                <input type="password" id="confirm6" class="password-input" placeholder="Confirm password">
+                                <button type="button" class="toggle-btn" data-target="confirm6" aria-label="Toggle password visibility">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                            <div class="password-match" data-targets="password6,confirm6">
+                                <span class="match-text">Passwords don't match</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Accessibility Features -->
+        <section id="accessibility" class="section">
+            <div class="container">
+                <h2>Accessibility Features</h2>
+                <p>Password fields designed with accessibility in mind</p>
+                
+                <div class="demo-grid">
+                    <div class="demo-card">
+                        <h3>High Contrast Mode</h3>
+                        <div class="password-field high-contrast">
+                            <label for="password7">Password (High Contrast)</label>
+                            <div class="input-group">
+                                <input type="password" id="password7" class="password-input" placeholder="Enter your password">
+                                <button type="button" class="toggle-btn" data-target="password7" aria-label="Toggle password visibility">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="demo-card">
+                        <h3>Large Text Mode</h3>
+                        <div class="password-field large-text">
+                            <label for="password8">Password (Large Text)</label>
+                            <div class="input-group">
+                                <input type="password" id="password8" class="password-input" placeholder="Enter your password">
+                                <button type="button" class="toggle-btn" data-target="password8" aria-label="Toggle password visibility">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="demo-card">
+                        <h3>Screen Reader Optimized</h3>
+                        <div class="password-field">
+                            <label for="password9">Password (Screen Reader)</label>
+                            <div class="input-group">
+                                <input type="password" id="password9" class="password-input" 
+                                       placeholder="Enter your password"
+                                       aria-describedby="password9-help">
+                                <button type="button" class="toggle-btn" data-target="password9" 
+                                        aria-label="Toggle password visibility. Currently hidden">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                            <div id="password9-help" class="sr-only">
+                                Use the toggle button to show or hide your password for verification
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Real-world Examples -->
+        <section id="examples" class="section alt-bg">
+            <div class="container">
+                <h2>Real-world Examples</h2>
+                <p>Password visibility toggle in common web application scenarios</p>
+                
+                <div class="examples-grid">
+                    <div class="example-card">
+                        <h3>Login Form</h3>
+                        <form class="login-form">
+                            <div class="form-group">
+                                <label for="login-email">Email Address</label>
+                                <input type="email" id="login-email" placeholder="Enter your email">
+                            </div>
+                            <div class="form-group">
+                                <label for="login-password">Password</label>
+                                <div class="input-group">
+                                    <input type="password" id="login-password" class="password-input" placeholder="Enter your password">
+                                    <button type="button" class="toggle-btn" data-target="login-password" aria-label="Toggle password visibility">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="form-options">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="remember-me">
+                                    <span>Remember me</span>
+                                </label>
+                                <a href="#" class="forgot-link">Forgot password?</a>
+                            </div>
+                            <button type="submit" class="btn-primary">Sign In</button>
+                        </form>
+                    </div>
+
+                    <div class="example-card">
+                        <h3>Registration Form</h3>
+                        <form class="registration-form">
+                            <div class="form-group">
+                                <label for="reg-name">Full Name</label>
+                                <input type="text" id="reg-name" placeholder="Enter your full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="reg-email">Email Address</label>
+                                <input type="email" id="reg-email" placeholder="Enter your email">
+                            </div>
+                            <div class="form-group">
+                                <label for="reg-password">Password</label>
+                                <div class="input-group">
+                                    <input type="password" id="reg-password" class="password-input" placeholder="Create a password">
+                                    <button type="button" class="toggle-btn" data-target="reg-password" aria-label="Toggle password visibility">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                                <div class="password-strength" data-target="reg-password">
+                                    <div class="strength-bar">
+                                        <div class="strength-fill"></div>
+                                    </div>
+                                    <span class="strength-text">Create a strong password</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="reg-confirm">Confirm Password</label>
+                                <div class="input-group">
+                                    <input type="password" id="reg-confirm" class="password-input" placeholder="Confirm your password">
+                                    <button type="button" class="toggle-btn" data-target="reg-confirm" aria-label="Toggle password visibility">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn-primary">Create Account</button>
+                        </form>
+                    </div>
+
+                    <div class="example-card">
+                        <h3>Change Password</h3>
+                        <form class="change-password-form">
+                            <div class="form-group">
+                                <label for="current-password">Current Password</label>
+                                <div class="input-group">
+                                    <input type="password" id="current-password" class="password-input" placeholder="Enter current password">
+                                    <button type="button" class="toggle-btn" data-target="current-password" aria-label="Toggle password visibility">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="new-password">New Password</label>
+                                <div class="input-group">
+                                    <input type="password" id="new-password" class="password-input" placeholder="Enter new password">
+                                    <button type="button" class="toggle-btn" data-target="new-password" aria-label="Toggle password visibility">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                                <div class="password-requirements" data-target="new-password">
+                                    <ul>
+                                        <li class="req-length">At least 8 characters</li>
+                                        <li class="req-uppercase">One uppercase letter</li>
+                                        <li class="req-lowercase">One lowercase letter</li>
+                                        <li class="req-number">One number</li>
+                                        <li class="req-special">One special character</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="confirm-new">Confirm New Password</label>
+                                <div class="input-group">
+                                    <input type="password" id="confirm-new" class="password-input" placeholder="Confirm new password">
+                                    <button type="button" class="toggle-btn" data-target="confirm-new" aria-label="Toggle password visibility">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn-primary">Update Password</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Overview -->
+        <section id="features" class="section">
+            <div class="container">
+                <h2>Features & Benefits</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Multiple Toggle Styles</h3>
+                        <p>Icon, text, and slider toggle options to match your design system</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-universal-access"></i>
+                        </div>
+                        <h3>Accessibility First</h3>
+                        <p>ARIA labels, keyboard navigation, and screen reader support</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Security Focused</h3>
+                        <p>Auto-hide functionality and secure password handling</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Mobile Responsive</h3>
+                        <p>Touch-friendly interface optimized for all devices</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Customizable Design</h3>
+                        <p>Easily customizable CSS to match your brand</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Clean Code</h3>
+                        <p>Well-structured, semantic HTML and efficient JavaScript</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Password Visibility Toggle</h3>
+                    <p>A comprehensive implementation of password visibility toggle features for modern web applications</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Features</h3>
+                    <ul>
+                        <li>Multiple Toggle Styles</li>
+                        <li>Accessibility Support</li>
+                        <li>Password Strength</li>
+                        <li>Real-time Validation</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#documentation">Documentation</a></li>
+                        <li><a href="#examples">Examples</a></li>
+                        <li><a href="#accessibility">Accessibility Guide</a></li>
+                        <li><a href="#api">API Reference</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Password Visibility Toggle. Built with accessibility and security in mind.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
